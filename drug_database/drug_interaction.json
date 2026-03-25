@@ -1,0 +1,414 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "last_updated": "2025-03-25",
+    "total_interactions": 40,
+    "severity_levels": {
+      "HIGH": "Contraindicated or requires immediate clinical intervention",
+      "MEDIUM": "Use with caution, monitor closely",
+      "LOW": "Minor interaction, generally manageable"
+    }
+  },
+  "interactions": [
+    {
+      "id": "DI001",
+      "drug_a": "warfarin",
+      "drug_b": "aspirin",
+      "severity": "HIGH",
+      "mechanism": "Pharmacodynamic synergy — additive antiplatelet and anticoagulant effects",
+      "effect": "Significantly increased bleeding risk, including GI and intracranial hemorrhage",
+      "management": "Avoid combination unless benefit outweighs risk; monitor INR closely if used together",
+      "category": "bleeding"
+    },
+    {
+      "id": "DI002",
+      "drug_a": "warfarin",
+      "drug_b": "ibuprofen",
+      "severity": "HIGH",
+      "mechanism": "NSAIDs inhibit platelet aggregation and displace warfarin from plasma proteins",
+      "effect": "Elevated INR, increased bleeding risk",
+      "management": "Avoid; use paracetamol as safer alternative for pain relief",
+      "category": "bleeding"
+    },
+    {
+      "id": "DI003",
+      "drug_a": "warfarin",
+      "drug_b": "amoxicillin",
+      "severity": "MEDIUM",
+      "mechanism": "Antibiotics reduce gut flora that produce vitamin K, altering INR",
+      "effect": "Unpredictable INR fluctuation, possible over-anticoagulation",
+      "management": "Monitor INR closely during and for 1 week after antibiotic course",
+      "category": "anticoagulation"
+    },
+    {
+      "id": "DI004",
+      "drug_a": "warfarin",
+      "drug_b": "omeprazole",
+      "severity": "LOW",
+      "mechanism": "Omeprazole inhibits CYP2C19, slowing warfarin metabolism",
+      "effect": "Minor INR increase",
+      "management": "Monitor INR; dose adjustment rarely needed",
+      "category": "anticoagulation"
+    },
+    {
+      "id": "DI005",
+      "drug_a": "warfarin",
+      "drug_b": "fluconazole",
+      "severity": "HIGH",
+      "mechanism": "Fluconazole strongly inhibits CYP2C9, the primary warfarin metabolising enzyme",
+      "effect": "Dramatic INR elevation, serious bleeding risk",
+      "management": "Contraindicated combination; if unavoidable, halve warfarin dose and monitor INR daily",
+      "category": "bleeding"
+    },
+    {
+      "id": "DI006",
+      "drug_a": "metformin",
+      "drug_b": "alcohol",
+      "severity": "HIGH",
+      "mechanism": "Both inhibit hepatic lactate clearance",
+      "effect": "Lactic acidosis risk — potentially fatal",
+      "management": "Advise patients to avoid alcohol; hold metformin during heavy alcohol use",
+      "category": "metabolic"
+    },
+    {
+      "id": "DI007",
+      "drug_a": "metformin",
+      "drug_b": "iodine contrast",
+      "severity": "HIGH",
+      "mechanism": "Contrast-induced nephropathy reduces metformin clearance",
+      "effect": "Acute kidney injury and lactic acidosis",
+      "management": "Hold metformin 48 hours before and after contrast procedures",
+      "category": "renal"
+    },
+    {
+      "id": "DI008",
+      "drug_a": "simvastatin",
+      "drug_b": "amiodarone",
+      "severity": "HIGH",
+      "mechanism": "Amiodarone inhibits CYP3A4 and CYP2C9, raising simvastatin plasma levels",
+      "effect": "Myopathy and rhabdomyolysis risk",
+      "management": "Limit simvastatin dose to 20mg/day or switch to rosuvastatin/pravastatin",
+      "category": "musculoskeletal"
+    },
+    {
+      "id": "DI009",
+      "drug_a": "simvastatin",
+      "drug_b": "clarithromycin",
+      "severity": "HIGH",
+      "mechanism": "Clarithromycin is a potent CYP3A4 inhibitor, markedly increasing statin levels",
+      "effect": "High risk of myopathy and rhabdomyolysis",
+      "management": "Hold simvastatin during clarithromycin course; restart after antibiotic completed",
+      "category": "musculoskeletal"
+    },
+    {
+      "id": "DI010",
+      "drug_a": "simvastatin",
+      "drug_b": "amlodipine",
+      "severity": "MEDIUM",
+      "mechanism": "Amlodipine inhibits CYP3A4, moderately elevating simvastatin exposure",
+      "effect": "Increased myopathy risk at high simvastatin doses",
+      "management": "Limit simvastatin to 20mg/day when co-administered",
+      "category": "musculoskeletal"
+    },
+    {
+      "id": "DI011",
+      "drug_a": "lisinopril",
+      "drug_b": "ibuprofen",
+      "severity": "MEDIUM",
+      "mechanism": "NSAIDs inhibit prostaglandin synthesis, reducing renal blood flow and ACE inhibitor efficacy",
+      "effect": "Reduced antihypertensive effect; risk of acute kidney injury",
+      "management": "Avoid regular NSAID use; monitor blood pressure and renal function",
+      "category": "renal"
+    },
+    {
+      "id": "DI012",
+      "drug_a": "lisinopril",
+      "drug_b": "spironolactone",
+      "severity": "HIGH",
+      "mechanism": "Both drugs reduce aldosterone activity, raising serum potassium",
+      "effect": "Hyperkalaemia — risk of dangerous cardiac arrhythmias",
+      "management": "Monitor potassium and renal function closely; use lowest effective doses",
+      "category": "cardiac"
+    },
+    {
+      "id": "DI013",
+      "drug_a": "lisinopril",
+      "drug_b": "potassium chloride",
+      "severity": "MEDIUM",
+      "mechanism": "ACE inhibitors reduce potassium excretion; supplemental potassium compounds this",
+      "effect": "Hyperkalaemia",
+      "management": "Monitor serum potassium; avoid unless treating documented deficiency",
+      "category": "electrolyte"
+    },
+    {
+      "id": "DI014",
+      "drug_a": "aspirin",
+      "drug_b": "ibuprofen",
+      "severity": "MEDIUM",
+      "mechanism": "Ibuprofen competitively occupies COX-1, blocking aspirin's antiplatelet binding site",
+      "effect": "Reduced cardioprotective effect of low-dose aspirin",
+      "management": "Take aspirin at least 2 hours before ibuprofen to preserve antiplatelet effect",
+      "category": "cardiovascular"
+    },
+    {
+      "id": "DI015",
+      "drug_a": "aspirin",
+      "drug_b": "clopidogrel",
+      "severity": "MEDIUM",
+      "mechanism": "Dual antiplatelet therapy — synergistic platelet inhibition",
+      "effect": "Increased bleeding risk, though combination is sometimes intentional post-ACS",
+      "management": "Used intentionally in ACS; monitor for bleeding; use PPI for GI protection",
+      "category": "bleeding"
+    },
+    {
+      "id": "DI016",
+      "drug_a": "ciprofloxacin",
+      "drug_b": "theophylline",
+      "severity": "HIGH",
+      "mechanism": "Ciprofloxacin inhibits CYP1A2, dramatically raising theophylline plasma levels",
+      "effect": "Theophylline toxicity — seizures, arrhythmias, nausea",
+      "management": "Halve theophylline dose; monitor plasma levels closely",
+      "category": "toxicity"
+    },
+    {
+      "id": "DI017",
+      "drug_a": "ciprofloxacin",
+      "drug_b": "antacids",
+      "severity": "MEDIUM",
+      "mechanism": "Divalent cations (Mg2+, Al3+) chelate ciprofloxacin in the gut",
+      "effect": "Markedly reduced ciprofloxacin absorption and efficacy",
+      "management": "Administer ciprofloxacin 2 hours before or 6 hours after antacids",
+      "category": "absorption"
+    },
+    {
+      "id": "DI018",
+      "drug_a": "ssri",
+      "drug_b": "tramadol",
+      "severity": "HIGH",
+      "mechanism": "Additive serotonergic stimulation at 5-HT receptors",
+      "effect": "Serotonin syndrome — agitation, hyperthermia, neuromuscular abnormalities",
+      "management": "Avoid combination; if necessary, use lowest tramadol dose and monitor closely",
+      "category": "serotonin"
+    },
+    {
+      "id": "DI019",
+      "drug_a": "ssri",
+      "drug_b": "maoi",
+      "severity": "HIGH",
+      "mechanism": "MAOIs prevent serotonin breakdown; SSRIs increase serotonin release",
+      "effect": "Severe serotonin syndrome — potentially fatal",
+      "management": "Contraindicated; allow 14-day washout between agents",
+      "category": "serotonin"
+    },
+    {
+      "id": "DI020",
+      "drug_a": "ssri",
+      "drug_b": "aspirin",
+      "severity": "MEDIUM",
+      "mechanism": "SSRIs deplete platelet serotonin stores, reducing platelet aggregation",
+      "effect": "Increased GI bleeding risk when combined with antiplatelet drugs",
+      "management": "Consider PPI co-prescription; monitor for GI bleeding symptoms",
+      "category": "bleeding"
+    },
+    {
+      "id": "DI021",
+      "drug_a": "digoxin",
+      "drug_b": "amiodarone",
+      "severity": "HIGH",
+      "mechanism": "Amiodarone inhibits P-glycoprotein and reduces renal digoxin clearance",
+      "effect": "Digoxin toxicity — bradycardia, heart block, nausea, visual disturbances",
+      "management": "Halve digoxin dose when starting amiodarone; monitor levels and ECG",
+      "category": "cardiac"
+    },
+    {
+      "id": "DI022",
+      "drug_a": "digoxin",
+      "drug_b": "furosemide",
+      "severity": "MEDIUM",
+      "mechanism": "Furosemide causes hypokalaemia, increasing myocardial sensitivity to digoxin",
+      "effect": "Digoxin toxicity even at normal serum digoxin levels",
+      "management": "Monitor potassium and digoxin levels; supplement potassium if needed",
+      "category": "cardiac"
+    },
+    {
+      "id": "DI023",
+      "drug_a": "methotrexate",
+      "drug_b": "nsaids",
+      "severity": "HIGH",
+      "mechanism": "NSAIDs reduce renal clearance of methotrexate via prostaglandin inhibition",
+      "effect": "Methotrexate toxicity — bone marrow suppression, mucositis, renal failure",
+      "management": "Avoid NSAIDs during methotrexate therapy; use paracetamol for analgesia",
+      "category": "toxicity"
+    },
+    {
+      "id": "DI024",
+      "drug_a": "methotrexate",
+      "drug_b": "trimethoprim",
+      "severity": "HIGH",
+      "mechanism": "Both drugs inhibit dihydrofolate reductase — synergistic folate depletion",
+      "effect": "Severe bone marrow suppression and megaloblastic anaemia",
+      "management": "Contraindicated; choose alternative antibiotic",
+      "category": "haematological"
+    },
+    {
+      "id": "DI025",
+      "drug_a": "lithium",
+      "drug_b": "ibuprofen",
+      "severity": "HIGH",
+      "mechanism": "NSAIDs reduce renal lithium excretion by inhibiting prostaglandins",
+      "effect": "Lithium toxicity — tremor, confusion, polyuria, arrhythmias",
+      "management": "Avoid NSAIDs; use paracetamol; monitor lithium levels if NSAID unavoidable",
+      "category": "toxicity"
+    },
+    {
+      "id": "DI026",
+      "drug_a": "lithium",
+      "drug_b": "furosemide",
+      "severity": "HIGH",
+      "mechanism": "Loop diuretics increase renal sodium loss, triggering compensatory lithium retention",
+      "effect": "Lithium toxicity",
+      "management": "Monitor lithium levels closely; consider dose reduction; ensure adequate hydration",
+      "category": "toxicity"
+    },
+    {
+      "id": "DI027",
+      "drug_a": "atorvastatin",
+      "drug_b": "clarithromycin",
+      "severity": "HIGH",
+      "mechanism": "Clarithromycin inhibits CYP3A4, greatly increasing atorvastatin exposure",
+      "effect": "Myopathy and rhabdomyolysis",
+      "management": "Temporarily hold atorvastatin during clarithromycin course",
+      "category": "musculoskeletal"
+    },
+    {
+      "id": "DI028",
+      "drug_a": "sildenafil",
+      "drug_b": "nitrates",
+      "severity": "HIGH",
+      "mechanism": "Both cause vasodilation via nitric oxide/cGMP pathway — profound synergism",
+      "effect": "Severe hypotension, syncope, myocardial infarction risk",
+      "management": "Absolutely contraindicated; 24–48 hour gap minimum between agents",
+      "category": "cardiovascular"
+    },
+    {
+      "id": "DI029",
+      "drug_a": "phenytoin",
+      "drug_b": "fluconazole",
+      "severity": "HIGH",
+      "mechanism": "Fluconazole inhibits CYP2C9, markedly reducing phenytoin clearance",
+      "effect": "Phenytoin toxicity — nystagmus, ataxia, confusion",
+      "management": "Monitor phenytoin levels closely; dose reduction likely needed",
+      "category": "toxicity"
+    },
+    {
+      "id": "DI030",
+      "drug_a": "phenytoin",
+      "drug_b": "oral contraceptives",
+      "severity": "HIGH",
+      "mechanism": "Phenytoin induces CYP3A4, accelerating oestrogen and progestogen metabolism",
+      "effect": "Contraceptive failure",
+      "management": "Use higher-dose pill or alternative contraception (IUD, barrier method)",
+      "category": "endocrine"
+    },
+    {
+      "id": "DI031",
+      "drug_a": "clopidogrel",
+      "drug_b": "omeprazole",
+      "severity": "MEDIUM",
+      "mechanism": "Omeprazole inhibits CYP2C19, reducing conversion of clopidogrel to active metabolite",
+      "effect": "Reduced antiplatelet efficacy",
+      "management": "Switch to pantoprazole or rabeprazole if PPI needed alongside clopidogrel",
+      "category": "cardiovascular"
+    },
+    {
+      "id": "DI032",
+      "drug_a": "amiodarone",
+      "drug_b": "metoprolol",
+      "severity": "MEDIUM",
+      "mechanism": "Additive negative chronotropic and dromotropic effects on the heart",
+      "effect": "Severe bradycardia and heart block",
+      "management": "Monitor heart rate and ECG; reduce beta-blocker dose",
+      "category": "cardiac"
+    },
+    {
+      "id": "DI033",
+      "drug_a": "rifampicin",
+      "drug_b": "oral contraceptives",
+      "severity": "HIGH",
+      "mechanism": "Rifampicin is a potent CYP3A4 inducer, dramatically accelerating hormone metabolism",
+      "effect": "Contraceptive failure",
+      "management": "Use non-hormonal contraception during rifampicin therapy and for 4 weeks after",
+      "category": "endocrine"
+    },
+    {
+      "id": "DI034",
+      "drug_a": "tacrolimus",
+      "drug_b": "clarithromycin",
+      "severity": "HIGH",
+      "mechanism": "CYP3A4 inhibition raises tacrolimus blood levels dramatically",
+      "effect": "Nephrotoxicity and neurotoxicity from tacrolimus overexposure",
+      "management": "Monitor tacrolimus trough levels daily; significant dose reduction required",
+      "category": "toxicity"
+    },
+    {
+      "id": "DI035",
+      "drug_a": "carbamazepine",
+      "drug_b": "oral contraceptives",
+      "severity": "HIGH",
+      "mechanism": "Carbamazepine induces CYP3A4, accelerating oestrogen metabolism",
+      "effect": "Contraceptive failure",
+      "management": "Use non-hormonal contraception; counsel patient explicitly",
+      "category": "endocrine"
+    },
+    {
+      "id": "DI036",
+      "drug_a": "furosemide",
+      "drug_b": "gentamicin",
+      "severity": "HIGH",
+      "mechanism": "Both are independently ototoxic and nephrotoxic; furosemide increases inner ear drug accumulation",
+      "effect": "Irreversible hearing loss and acute kidney injury",
+      "management": "Avoid concurrent use; if necessary, monitor renal function and audiometry",
+      "category": "toxicity"
+    },
+    {
+      "id": "DI037",
+      "drug_a": "haloperidol",
+      "drug_b": "amiodarone",
+      "severity": "HIGH",
+      "mechanism": "Both prolong cardiac QT interval via potassium channel blockade",
+      "effect": "Torsades de pointes — life-threatening ventricular arrhythmia",
+      "management": "Avoid combination; if necessary, monitor ECG continuously",
+      "category": "cardiac"
+    },
+    {
+      "id": "DI038",
+      "drug_a": "azithromycin",
+      "drug_b": "amiodarone",
+      "severity": "HIGH",
+      "mechanism": "Additive QT prolongation",
+      "effect": "Torsades de pointes and ventricular arrhythmia",
+      "management": "Avoid combination; choose non-QT-prolonging antibiotic",
+      "category": "cardiac"
+    },
+    {
+      "id": "DI039",
+      "drug_a": "doxycycline",
+      "drug_b": "antacids",
+      "severity": "MEDIUM",
+      "mechanism": "Divalent cations chelate tetracyclines, preventing GI absorption",
+      "effect": "Significantly reduced doxycycline bioavailability and antibiotic efficacy",
+      "management": "Separate dosing by at least 2–3 hours",
+      "category": "absorption"
+    },
+    {
+      "id": "DI040",
+      "drug_a": "alcohol",
+      "drug_b": "paracetamol",
+      "severity": "MEDIUM",
+      "mechanism": "Chronic alcohol use induces CYP2E1, increasing toxic NAPQI metabolite production",
+      "effect": "Hepatotoxicity at normal paracetamol doses in heavy drinkers",
+      "management": "Advise patients who drink heavily to limit paracetamol to 2g/day maximum",
+      "category": "hepatic"
+    }
+  ]
+}
